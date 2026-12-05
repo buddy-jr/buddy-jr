@@ -15,7 +15,7 @@
 </p>
 
 ---
-### 👨‍💻 About Me:
+
 - 🎓 **BS Computer Science** student at Northwest Samar State University
 - 🌍 **Location:** Calbayog City, Western Samar, Philippines
 - 🔭 **Focus:** Building web applications, Building simple mobile application, and exploring full-stack development
