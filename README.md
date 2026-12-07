@@ -62,5 +62,4 @@
 </div>
 
 // Requirement 3: Loop 1
-for (let i = 0; i < limit; i++) {
-  // Requirement 2: Conditional
+for (let i = 0; i < lim
