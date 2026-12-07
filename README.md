@@ -75,7 +75,4 @@ class BankAccount {
     }
   }
   // Requirement 3: Method 2
-  getBalance() {
-    return this.#balance;
-  }
-}
+  getBalance
