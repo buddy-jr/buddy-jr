@@ -60,3 +60,15 @@
     </picture>
   </a>
 </div>
+
+// Requirement 3: Loop 1
+for (let i = 0; i < limit; i++) {
+  // Requirement 2: Conditional 1
+  if (i % 2 === 0) {
+    count++;
+  // Requirement 2: Conditional 2
+  } else if (i === 3) {
+    total += 10;
+  }
+}
+
