@@ -60,6 +60,3 @@
     </picture>
   </a>
 </div>
-
-// Requirement 1: Let variable 1
-let count = 0
