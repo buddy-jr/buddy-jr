@@ -89,6 +89,3 @@ class SavingsAccount extends BankAccount {
 
 const acc = new SavingsAccount(1000);
 acc.addInterest();
-console.log(acc.getBalance());
-Act3.js
-Displaying Act3.js.
