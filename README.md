@@ -81,4 +81,3 @@ class BankAccount {
 }
 
 // Requirement 1: Class 2
-class SavingsAccount extends BankAccount
