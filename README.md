@@ -66,5 +66,3 @@ for (let i = 0; i < limit; i++) {
   // Requirement 2: Conditional 1
   if (i % 2 === 0) {
     count++;
-  // Requirement 2: Conditional 2
-
