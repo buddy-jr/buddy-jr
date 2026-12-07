@@ -86,6 +86,3 @@ class SavingsAccount extends BankAccount {
     this.deposit(this.getBalance() * 0.05);
   }
 }
-
-const acc = new SavingsAccount(1000);
-acc.addInterest();
