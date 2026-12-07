@@ -59,8 +59,4 @@
       <img alt="Buddy's GitHub Contribution Snake" src="https://raw.githubusercontent.com/buddy-jr/buddy-jr/output/github-contribution-grid-snake.svg" width="100%" />
     </picture>
   </a>
-</div>
-
-// Requirement 1: Arrow function 1 & Requirement 2: Template literal 1
-const f1 = (a) => `Value 1: ${a}`;
-// Requirement 1: Arrow function 
+</div> 
