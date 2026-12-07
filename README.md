@@ -60,19 +60,3 @@
     </picture>
   </a>
 </div>
-// Requirement 1: Class 1
-class BankAccount {
-  // Requirement 2: Encapsulation (private field)
-  #balance = 0;
-  constructor(initialBalance) {
-    this.#balance = initialBalance;
-  }
-  // Requirement 3: Method 1
-  deposit(amount) {
-    // Requirement 4: Conditional
-    if (amount > 0) {
-      this.#balance += amount;
-    }
-  }
-  // Requirement 3: Method 2
-  getBalance
