@@ -60,6 +60,3 @@
     </picture>
   </a>
 </div>
-
-// Requirement 3: Loop 1
-for (let i = 0; i < lim
