@@ -64,6 +64,3 @@
 // Requirement 1: Let variable 1
 let count = 0;
 // Requirement 1: Let variable 2
-let total = 0;
-// Requirement 1: Let variable 3
-let limit = 5;
