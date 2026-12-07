@@ -60,5 +60,3 @@
     </picture>
   </a>
 </div>
-// Requirement 3: Const variable 1
-const x = 10;
