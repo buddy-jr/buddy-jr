@@ -79,5 +79,3 @@ class BankAccount {
     return this.#balance;
   }
 }
-
-// Requirement 1: Class 2
